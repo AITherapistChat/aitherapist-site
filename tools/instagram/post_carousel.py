@@ -53,11 +53,19 @@ def api(method, path, **params):
         req = urllib.request.Request(f"{url}?{data.decode()}")
     else:
         req = urllib.request.Request(url, data=data, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        sys.exit(f"{method} {path}: {e.code} {e.read().decode()}")
+    # Канал до graph.instagram.com рвёт TLS-хендшейк через раз (22.11.2026), поэтому
+    # сетевые сбои повторяем. Повтор безопасен: лишние контейнеры Instagram удаляет
+    # сам, а media_publish с тем же creation_id второй пост не создаёт.
+    for attempt in range(8):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            sys.exit(f"{method} {path}: {e.code} {e.read().decode()}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            print(f"  сеть: {e}, повтор {attempt + 1}/8")
+            time.sleep(3 + attempt * 2)
+    sys.exit(f"{method} {path}: сеть недоступна после 8 попыток")
 
 
 def wait_ready(cid):
@@ -111,7 +119,8 @@ def main():
     dst = ARCHIVE / folder.name
     dst.mkdir(parents=True, exist_ok=True)
     for p in images + [caption_file] + list(folder.glob("_sheet.jpg")):
-        shutil.copy2(p, dst / p.name)
+        if p.resolve() != (dst / p.name).resolve():
+            shutil.copy2(p, dst / p.name)
     (dst / "ссылка.txt").write_text(f"{link}\nmedia_id {media_id}\n", encoding="utf-8")
     print("архив:", dst)
 
