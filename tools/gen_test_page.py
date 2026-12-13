@@ -236,4 +236,6 @@ def write(tests):
 
 if __name__ == "__main__":
     from tests_data import TESTS
+    from tests_dec2026_data import TESTS as DECEMBER_TESTS
+    TESTS.extend(DECEMBER_TESTS)
     write(TESTS)

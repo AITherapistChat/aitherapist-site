@@ -1,6 +1,42 @@
 {
  "tests": [
   {
+   "title": "Тест на прокрастинацию: почему вы откладываете дела",
+   "description": "Что мешает начать: неясный первый шаг, неприятные чувства или привычка тянуть до срока? Разберите свой профиль.",
+   "image": "https://aitherapist.ru/assets/testy/prokrastinatsiya-cover.webp",
+   "url": "https://aitherapist.ru/testy/prokrastinatsiya.html",
+   "date": "2026-12-13",
+   "scale": "Самопроверка привычки откладывать",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "title": "Тест на синдром самозванца: почему трудно признать свой успех",
+   "description": "Почему успех кажется случайностью? Самопроверка покажет, где именно возникает сомнение: в признании заслуг, страхе оценки или сверхусилиях.",
+   "image": "https://aitherapist.ru/assets/testy/sindrom-samozvantsa-cover.webp",
+   "url": "https://aitherapist.ru/testy/sindrom-samozvantsa.html",
+   "date": "2026-12-13",
+   "scale": "Самопроверка переживания самозванца",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "title": "Тест на социальную тревожность: что именно мешает общаться",
+   "description": "Страх оценки, избегание и влияние на жизнь: узнайте, какая часть социальной тревоги сильнее именно у вас.",
+   "image": "https://aitherapist.ru/assets/testy/socialnaya-trevozhnost-cover.webp",
+   "url": "https://aitherapist.ru/testy/socialnaya-trevozhnost.html",
+   "date": "2026-12-13",
+   "scale": "Самопроверка социальной тревоги",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
    "title": "Тест на эмпатию: сопереживание и умение поддержать",
    "description": "Чувствовать чужую боль и уметь помочь — разные вещи. Тест показывает обе стороны эмпатии и предупреждает, когда сопереживание начинает выматывать.",
    "image": "https://aitherapist.ru/assets/testy/empatiya-cover.webp",
