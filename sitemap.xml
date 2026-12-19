@@ -38,8 +38,14 @@
   </url>
   <url>
     <loc>https://aitherapist.ru/blog/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aitherapist.ru/blog/toksicheskiy-styd.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
