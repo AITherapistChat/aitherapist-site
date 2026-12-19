@@ -1,6 +1,16 @@
 {
  "articles": [
   {
+   "title": "Токсический стыд: что это, признаки и как избавиться",
+   "description": "Почему возникает токсический стыд, как отличить его от вины и перестать осуждать себя. 6 признаков, живые примеры, упражнение и 7 шагов самопомощи.",
+   "image": "https://aitherapist.ru/assets/blog/toksicheskiy-styd-cover.webp",
+   "url": "https://aitherapist.ru/blog/toksicheskiy-styd.html",
+   "date": "2026-12-19",
+   "minutes": 12,
+   "w": 1200,
+   "h": 630
+  },
+  {
    "title": "Почему друзья отдаляются без ссоры и что делать",
    "description": "Друг стал писать реже, хотя вы не ссорились? Как отличить временную паузу от односторонней дружбы, что написать первым и когда перестать ждать ответа.",
    "image": "https://aitherapist.ru/assets/blog/pochemu-druzya-otdalyayutsya-cover.webp",
@@ -66,7 +76,7 @@
    "image": "https://aitherapist.ru/assets/blog/prokruchivayu-razgovory-v-golove-cover.webp",
    "url": "https://aitherapist.ru/blog/prokruchivayu-razgovory-v-golove.html",
    "date": "2026-11-07",
-   "minutes": 18,
+   "minutes": 19,
    "w": 1200,
    "h": 630
   },
@@ -96,7 +106,7 @@
    "image": "https://aitherapist.ru/assets/blog/perfekcionizm-cover.webp",
    "url": "https://aitherapist.ru/blog/perfekcionizm.html",
    "date": "2026-10-29",
-   "minutes": 18,
+   "minutes": 19,
    "w": 1200,
    "h": 630
   },
@@ -423,172 +433,172 @@
   {
    "title": "Осенняя депрессия: почему накрывает осенью и 8 способов справиться",
    "description": "Осенняя депрессия или просто хандра: 9 признаков, почему осенью нет сил, помогают ли светотерапия и витамин D, и 8 шагов, чтобы пережить осень.",
-   "image": "https://aitherapist.ru/assets/blog/osennyaya-depressiya-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/osennyaya-depressiya-cover-og.webp",
    "url": "https://aitherapist.ru/blog/osennyaya-depressiya.html",
    "date": "2026-08-07",
    "minutes": 25,
-   "w": 960,
-   "h": 640
+   "w": 1728,
+   "h": 910
   },
   {
    "title": "Как пережить смерть близкого человека: 9 шагов, которые помогают",
    "description": "Сколько длится горе и почему этапы не идут по порядку: что делать в первые дни, как справиться с чувством вины и когда горе становится осложнённым.",
-   "image": "https://aitherapist.ru/assets/blog/gore-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/gore-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-perezhit-smert-blizkogo.html",
    "date": "2026-08-02",
    "minutes": 21,
-   "w": 960,
-   "h": 640
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Токсичные отношения: 12 признаков и как из них выйти",
    "description": "Чем токсичные отношения отличаются от трудных и абьюзивных: 12 признаков, газлайтинг и цикл качелей, почему трудно уйти и как выйти безопасно.",
-   "image": "https://aitherapist.ru/assets/blog/toksichnye-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/toksichnye-cover-og.webp",
    "url": "https://aitherapist.ru/blog/toksichnye-otnosheniya.html",
    "date": "2026-07-31",
    "minutes": 23,
-   "w": 960,
-   "h": 640
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Депрессия: 10 признаков, что делать и когда идти к врачу",
    "description": "Чем депрессия отличается от плохого настроения, выгорания и апатии: 10 признаков, экспресс-проверка, 8 шагов и когда обращаться к врачу срочно.",
-   "image": "https://aitherapist.ru/assets/blog/depressiya-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/depressiya-cover-og.webp",
    "url": "https://aitherapist.ru/blog/depressiya-priznaki-chto-delat.html",
    "date": "2026-07-29",
    "minutes": 20,
-   "w": 960,
-   "h": 640
+   "w": 1727,
+   "h": 910
   },
   {
    "title": "Тревожное расстройство: виды, симптомы, причины и лечение",
    "description": "Чем тревожное расстройство отличается от обычной тревоги: 6 видов с признаками, симптомы в теле и мыслях, причины, шкала GAD-7 для самопроверки и методы лечения.",
-   "image": "https://aitherapist.ru/assets/blog/trevozhnoe-rasstroystvo-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/trevozhnoe-rasstroystvo-cover-og.webp",
    "url": "https://aitherapist.ru/blog/trevoga-polnyy-gid.html",
    "date": "2026-07-28",
    "minutes": 14,
-   "w": 820,
-   "h": 470
+   "w": 1728,
+   "h": 910
   },
   {
    "title": "Как справиться с одиночеством: 8 шагов, когда рядом никого нет",
    "description": "Почему возникает чувство одиночества и почему одиноко даже среди людей: чем оно опасно, 8 шагов, что делать сейчас, и когда идти к специалисту.",
-   "image": "https://aitherapist.ru/assets/blog/odinochestvo-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/odinochestvo-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-spravitsya-s-odinochestvom.html",
    "date": "2026-07-27",
    "minutes": 18,
-   "w": 960,
-   "h": 640
+   "w": 1728,
+   "h": 910
   },
   {
    "title": "Апатия: почему нет сил и ничего не хочется — и что делать",
    "description": "Апатия: почему нет сил и ничего не хочется, что происходит в мозге, чем отличается от лени и депрессии, 7 шагов вернуть энергию, мифы и когда пора к специалисту.",
-   "image": "https://aitherapist.ru/assets/blog/apatiya-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/apatiya-cover-og.webp",
    "url": "https://aitherapist.ru/blog/apatiya.html",
    "date": "2026-07-18",
    "minutes": 11,
-   "w": 531,
-   "h": 391
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Как пережить расставание и отпустить человека: 8 шагов",
    "description": "Как пережить расставание: почему так больно, сколько длится боль, что делать в первые дни и 8 шагов, чтобы отпустить человека.",
-   "image": "https://aitherapist.ru/assets/blog/rasstavanie-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/rasstavanie-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-perezhit-rasstavanie.html",
    "date": "2026-07-13",
    "minutes": 17,
-   "w": 755,
-   "h": 423
+   "w": 1729,
+   "h": 910
   },
   {
    "title": "Прокрастинация: почему вы откладываете дела и 7 способов перестать",
    "description": "Почему мы откладываем важные дела и чем прокрастинация отличается от лени: цикл прокрастинации, 7 способов перестать и что делать прямо сейчас.",
-   "image": "https://aitherapist.ru/assets/blog/prokrastinaciya-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/prokrastinaciya-cover-og.webp",
    "url": "https://aitherapist.ru/blog/prokrastinatsiya.html",
    "date": "2026-07-09",
    "minutes": 10,
-   "w": 1080,
-   "h": 720
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Как повысить самооценку: 8 шагов, которые реально работают",
    "description": "Как повысить самооценку: что это, почему она занижается, признаки низкой самооценки, быстрый тест и 8 рабочих шагов, чтобы поднять уверенность в себе. По делу, с примерами.",
-   "image": "https://aitherapist.ru/assets/blog/samoocenka-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/samoocenka-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-povysit-samootsenku.html",
    "date": "2026-07-04",
    "minutes": 16,
-   "w": 860,
-   "h": 518
+   "w": 1728,
+   "h": 910
   },
   {
    "title": "Синдром самозванца: 7 способов перестать чувствовать себя обманщиком",
    "description": "Синдром самозванца: что это, почему возникает, как проявляется, 5 типов самозванца и 7 способов перестать обесценивать свои успехи. Понятно, по делу, с примерами.",
-   "image": "https://aitherapist.ru/assets/blog/impostor-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/impostor-cover-og.webp",
    "url": "https://aitherapist.ru/blog/sindrom-samozvantsa.html",
    "date": "2026-07-03",
    "minutes": 13,
-   "w": 799,
-   "h": 451
+   "w": 1724,
+   "h": 912
   },
   {
    "title": "Стресс на работе: 8 способов справиться и не выгореть",
    "description": "Стресс на работе: почему он возникает, как понять, что он перешёл черту, 8 способов справиться в моменте, что делать в долгую и когда нужен специалист. Просто и по делу.",
-   "image": "https://aitherapist.ru/assets/blog/stress-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/stress-cover-og.webp",
    "url": "https://aitherapist.ru/blog/stress-na-rabote.html",
    "date": "2026-07-02",
    "minutes": 10,
-   "w": 960,
-   "h": 640
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Навязчивые мысли: как избавиться, почему появляются и что делать",
    "description": "Навязчивые мысли: почему появляются, чем отличаются от ОКР и как от них избавиться — 7 рабочих техник и признак, при котором нужен специалист.",
-   "image": "https://aitherapist.ru/assets/blog/navyazchivye-mysli-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/navyazchivye-mysli-cover-og.webp",
    "url": "https://aitherapist.ru/blog/navyazchivye-mysli.html",
    "date": "2026-07-01",
    "minutes": 11,
-   "w": 900,
-   "h": 600
+   "w": 1730,
+   "h": 909
   },
   {
    "title": "Эмоциональное выгорание: 5 стадий, признаки и как восстановиться",
    "description": "Эмоциональное выгорание: признаки и 5 стадий, чем отличается от усталости и депрессии и 7 шагов к восстановлению сил. Как выйти из выгорания и когда нужен специалист.",
-   "image": "https://aitherapist.ru/assets/blog/burnout-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/burnout-cover-og.webp",
    "url": "https://aitherapist.ru/blog/emotsionalnoe-vygoranie.html",
    "date": "2026-06-28",
    "minutes": 9,
-   "w": 645,
-   "h": 366
+   "w": 1729,
+   "h": 910
   },
   {
    "title": "Бессонница при тревоге: почему не спится и что делать",
    "description": "Не можете уснуть из-за тревоги? Почему тревога мешает спать, что сделать прямо сейчас, 8 правил гигиены сна, метод КПТ-бессонницы и когда обращаться к врачу.",
-   "image": "https://aitherapist.ru/assets/blog/sleep-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/sleep-cover-og.webp",
    "url": "https://aitherapist.ru/blog/bessonnitsa-pri-trevoge.html",
    "date": "2026-06-27",
    "minutes": 10,
-   "w": 820,
-   "h": 406
+   "w": 1729,
+   "h": 910
   },
   {
    "title": "Как справиться с тревогой: 8 техник, которые реально помогают",
    "description": "Как справиться с тревогой: почему она возникает, как проявляется в теле и мыслях, 8 техник самопомощи и что делать при сильной тревоге сейчас.",
-   "image": "https://aitherapist.ru/assets/blog/anxiety-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/anxiety-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-spravitsya-s-trevogoy.html",
    "date": "2026-06-26",
    "minutes": 14,
-   "w": 820,
-   "h": 399
+   "w": 1729,
+   "h": 910
   },
   {
    "title": "Паническая атака: что делать в момент приступа — пошаговый алгоритм",
    "description": "Что делать при панической атаке: пошаговый алгоритм на момент приступа, как отличить её от инфаркта, как помочь другому и почему они повторяются.",
-   "image": "https://aitherapist.ru/assets/blog/panic-cover.webp",
+   "image": "https://aitherapist.ru/assets/blog/panic-cover-og.webp",
    "url": "https://aitherapist.ru/blog/panicheskaya-ataka-chto-delat.html",
    "date": "2026-06-26",
    "minutes": 12,
-   "w": 820,
-   "h": 348
+   "w": 1728,
+   "h": 910
   }
  ]
 }
