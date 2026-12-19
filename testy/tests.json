@@ -1,6 +1,54 @@
 {
  "tests": [
   {
+   "title": "Тест на бессонницу: насколько серьёзно нарушен ваш сон",
+   "description": "Долго не можете уснуть, просыпаетесь среди ночи или встаёте разбитым? Проверьте три стороны нарушения сна.",
+   "image": "https://aitherapist.ru/assets/testy/bessonnitsa-cover.webp",
+   "url": "https://aitherapist.ru/testy/bessonnitsa.html",
+   "date": "2026-12-19",
+   "scale": "Самопроверка качества сна и бессонницы",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "title": "Тест на личные границы: где именно вас проще всего продавить",
+   "description": "Трудно сказать «нет», накрывает вина за отказ или чужие дела вытесняют ваши? Разберите три стороны личных границ.",
+   "image": "https://aitherapist.ru/assets/testy/lichnye-granitsy-cover.webp",
+   "url": "https://aitherapist.ru/testy/lichnye-granitsy.html",
+   "date": "2026-12-19",
+   "scale": "Самопроверка личных границ",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "title": "Тест на токсичные отношения: есть ли в паре тревожные признаки",
+   "description": "Постоянное напряжение, обесценивание, контроль или сомнения в собственной памяти? Проверьте динамику ваших отношений.",
+   "image": "https://aitherapist.ru/assets/testy/toksichnye-otnosheniya-cover.webp",
+   "url": "https://aitherapist.ru/testy/toksichnye-otnosheniya.html",
+   "date": "2026-12-19",
+   "scale": "Самопроверка отношений на токсичность",
+   "questions": 13,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
+   "title": "Тест на зависимость от телефона: привычка или потеря контроля",
+   "description": "Автоматически тянетесь к экрану, теряете счёт времени в ленте или сбиваете сон? Проверьте три стороны привычки к телефону.",
+   "image": "https://aitherapist.ru/assets/testy/zavisimost-ot-telefona-cover.webp",
+   "url": "https://aitherapist.ru/testy/zavisimost-ot-telefona.html",
+   "date": "2026-12-19",
+   "scale": "Самопроверка зависимости от телефона",
+   "questions": 12,
+   "minutes_text": "3 минуты",
+   "w": 1200,
+   "h": 630
+  },
+  {
    "title": "Тест на прокрастинацию: почему вы откладываете дела",
    "description": "Что мешает начать: неясный первый шаг, неприятные чувства или привычка тянуть до срока? Разберите свой профиль.",
    "image": "https://aitherapist.ru/assets/testy/prokrastinatsiya-cover.webp",
