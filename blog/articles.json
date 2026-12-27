@@ -1,6 +1,16 @@
 {
  "articles": [
   {
+   "title": "Синдром отложенной жизни: как перестать ждать идеального момента",
+   "description": "Откладываете отдых, отношения или любимое дело до «лучших времён»? Разбираем признаки отложенной жизни, реальные ограничения и посильные шаги на сегодня.",
+   "image": "https://aitherapist.ru/assets/blog/sindrom-otlozhennoy-zhizni-cover.webp",
+   "url": "https://aitherapist.ru/blog/sindrom-otlozhennoy-zhizni.html",
+   "date": "2026-12-27",
+   "minutes": 11,
+   "w": 1200,
+   "h": 630
+  },
+  {
    "title": "Токсический стыд: что это, признаки и как избавиться",
    "description": "Почему возникает токсический стыд, как отличить его от вины и перестать осуждать себя. 6 признаков, живые примеры, упражнение и 7 шагов самопомощи.",
    "image": "https://aitherapist.ru/assets/blog/toksicheskiy-styd-cover.webp",
@@ -166,7 +176,7 @@
    "image": "https://aitherapist.ru/assets/blog/derealizaciya-cover.webp",
    "url": "https://aitherapist.ru/blog/derealizaciya.html",
    "date": "2026-10-17",
-   "minutes": 20,
+   "minutes": 21,
    "w": 1200,
    "h": 630
   },
@@ -576,7 +586,7 @@
    "image": "https://aitherapist.ru/assets/blog/sleep-cover-og.webp",
    "url": "https://aitherapist.ru/blog/bessonnitsa-pri-trevoge.html",
    "date": "2026-06-27",
-   "minutes": 10,
+   "minutes": 11,
    "w": 1729,
    "h": 910
   },
@@ -586,7 +596,7 @@
    "image": "https://aitherapist.ru/assets/blog/anxiety-cover-og.webp",
    "url": "https://aitherapist.ru/blog/kak-spravitsya-s-trevogoy.html",
    "date": "2026-06-26",
-   "minutes": 14,
+   "minutes": 15,
    "w": 1729,
    "h": 910
   },
