@@ -238,6 +238,10 @@ if __name__ == "__main__":
     from tests_data import TESTS
     from tests_dec2026_data import TESTS as DECEMBER_TESTS
     from tests_dec19_data import TESTS as DEC19_TESTS
+    from tests_next_data import TESTS as NEXT_TESTS
     TESTS.extend(DECEMBER_TESTS)
-    TESTS.extend(DEC19_TESTS)
+    # The newer editor-reviewed versions replace three December self-checks.
+    updated_slugs = {test["slug"] for test in NEXT_TESTS}
+    TESTS.extend(test for test in DEC19_TESTS if test["slug"] not in updated_slugs)
+    TESTS.extend(NEXT_TESTS)
     write(TESTS)

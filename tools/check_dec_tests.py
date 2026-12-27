@@ -10,6 +10,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 from tests_dec2026_data import TESTS
+from tests_next_data import TESTS as NEXT_TESTS
 
 ROOT = Path(__file__).resolve().parent.parent
 feed = json.loads((ROOT / "testy/tests.json").read_text(encoding="utf-8"))["tests"]
@@ -19,7 +20,7 @@ ET.fromstring(sitemap)
 for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', hub, re.S):
     json.loads(block)
 
-for test in TESTS:
+for test in TESTS + NEXT_TESTS:
     slug = test["slug"]
     html = (ROOT / "testy" / slug).read_text(encoding="utf-8")
     match = re.search(r'<script type="application/json" id="quiz-data">(.*?)</script>', html, re.S)
@@ -43,4 +44,9 @@ for test in TESTS:
     assert slug in hub and slug in sitemap, slug
     assert any(item["url"].endswith(slug) and item["questions"] == 12 for item in feed), slug
     assert html.count('class="cta-box"') == 1, slug
+    if test in NEXT_TESTS:
+        assert re.search(r'<h1>Тест на ', html), slug
+        assert re.findall(r'<h2>(.*?)</h2>', test["body"])[-1] == "Ограничения", slug
+        assert "37 бесплатных психологических тестов" in hub
+        assert "Тест на деперсонализацию и дереализацию" in hub
     print(f"OK {slug}")
